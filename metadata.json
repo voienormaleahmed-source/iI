@@ -1,0 +1,6 @@
+{
+  "name": "Qamar TV",
+  "description": "Sleek minimalist Smart TV Launcher with Arabic RTL, English, and French support, dynamic wallpapers, glassmorphism cards, D-Pad navigation, and Prayer Times & Azkar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
